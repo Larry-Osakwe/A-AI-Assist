@@ -1,5 +1,7 @@
 # GitHub PR Analyzer
 
+test to see if mcp works
+
 A full-stack application for analyzing GitHub Pull Requests using AI. This project includes a Next.js frontend and a Python FastAPI backend with LangGraph-powered analysis.
 
 ## Project Overview
